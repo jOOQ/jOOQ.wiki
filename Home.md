@@ -1,1 +1,3 @@
-Welcome to the jOOQ wiki!
+Please refer to the official jOOQ website to get more information:
+
+http://www.jooq.org
