@@ -1,3 +1,4 @@
-Please refer to the official jOOQ website to get more information:
+This Wiki provides useful information for contributions to the jOOQ code base.
 
-http://www.jooq.org
+If you're looking for documentation, please refer to the website for more information:
+https://www.jooq.org/learn
